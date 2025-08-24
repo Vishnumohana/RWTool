@@ -1,0 +1,48 @@
+/* === Sidebar === */
+.sidebar {
+  min-height: 100vh;
+  width: 220px;
+  background-color: #343a40;
+}
+
+.sidebar .nav-link {
+  color: #bbb;
+  padding: 10px 15px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+  background-color: rgba(255,255,255,0.2);
+  color: rgb(46, 0, 155) !important;
+  transform: translateX(5px);
+}
+
+/* === Top Navbar === */
+.topbar {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 20px;
+  font-size: 1.2rem;
+}
+
+/* === Metric Cards === */
+.metric-card {
+  background-color: #f8f9fa;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.metric-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* === Notification Cards === */
+.notification-card {
+  background-color: #fff;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}

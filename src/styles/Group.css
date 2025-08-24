@@ -1,0 +1,68 @@
+.groups-page h2 {
+  margin-bottom: 20px;
+}
+
+.create-group, .existing-groups {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.create-group input {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.create-group button {
+  background: #7b61ff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+.existing-groups table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.existing-groups th, .existing-groups td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+/* Delete button */
+.delete-btn {
+  background: white;
+  color: black;
+  border: 1px solid black;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #333;
+  color: white;
+  border-color: #333;
+}
+
+/* Edit button */
+.edit-btn {
+  background: #7b61ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}

@@ -1,0 +1,48 @@
+body {
+  background-color: #f4f5f7; /* soft grey tone */
+}
+
+.admin-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #7b61ff; /* Purple background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: white;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-primary {
+  background-color: #7b61ff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #5a48cc;
+}
+
+.btn-success {
+  background-color: #7b61ff;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #5a48cc;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #565e64;
+}
