@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useState } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
+import Pagination from "./Pagination";
 
 const UserApproval = () => {
   const requests = [
@@ -8,20 +9,21 @@ const UserApproval = () => {
     { id: 3, name: "Arjun Mehta", group: "Client Portfolio", date: "12 Aug 2025" },
   ];
 
+    const [currentPage, setCurrentPage] = useState(1);
+    const requestsPerPage = 5;
+  
+    const indexOfLast = currentPage * requestsPerPage;
+    const indexOfFirst = indexOfLast - requestsPerPage;
+    const currentRequests = requests.slice(indexOfFirst, indexOfLast);
+  
+    const totalPages = Math.ceil(requests.length / requestsPerPage);
+
   return (
     <div className="p-4">
       {/* Page Title */}
       <h3 className="fw-bold mb-4">User Access Request</h3>
 
-      {/* Search Bar */}
-      <div className="mb-3">
-        <input
-          type="text"
-          className="form-control shadow-sm"
-          placeholder="Search..."
-          style={{ maxWidth: "300px" }}
-        />
-      </div>
+
 
       {/* Requests Table */}
       <div className="card shadow-sm border-0">
@@ -36,7 +38,7 @@ const UserApproval = () => {
               </tr>
             </thead>
             <tbody>
-              {requests.map((req) => (
+              {currentRequests.map((req) => (
                 <tr key={req.id}>
                   <td className="px-4">{req.name}</td>
                   <td>{req.group}</td>
@@ -57,15 +59,7 @@ const UserApproval = () => {
         </div>
       </div>
 
-      {/* Approve All Button */}
-      <div className="text-center mt-4">
-        <button
-          className="btn text-white px-4 py-2"
-          style={{ backgroundColor: "#7b61ff" }}
-        >
-          Approve All
-        </button>
-      </div>
+      <Pagination currentPage={currentPage} totalPages={totalPages} onPageChange={setCurrentPage}></Pagination>
     </div>
   );
 };

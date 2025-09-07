@@ -23,18 +23,18 @@ const Layout = () => {
           </li>
           <li className="nav-item mb-2">
             <Link to="/groups" className="nav-link text-white sidebar-link">
-            <FaUser className="me-2" /> User Management
+            <FaUser className="me-2" /> Manage Groups
             </Link>
           </li>
           <li className="nav-item mb-2">
-            <a href="#" className="nav-link text-white sidebar-link">
-              <FaClipboardList className="me-2" /> Requests
-            </a>
+            <Link to="/approved" className="nav-link text-white sidebar-link">
+                <FaClipboardList className="me-2" /> Approved Requests
+            </Link>
           </li>
-          <li className="nav-item">
-            <a href="#" className="nav-link text-white sidebar-link">
-              <FaCog className="me-2" /> Settings
-            </a>
+          <li className="nav-item mb-2">
+            <Link to="/profile" className="nav-link white sidebar-link">
+            <FaCog className="me-2"></FaCog> Profile
+            </Link>
           </li>
         </ul>
       </div>

@@ -7,7 +7,7 @@ const AdminProfile = () => {
   return (
     <div className="container mt-4">
       <h2 className="mb-2">Admin Profile</h2>
-      <p className="text-muted mb-4">
+      <p className="text-muted mb-4">c
         Manage your account settings and preferences.
       </p>
 
